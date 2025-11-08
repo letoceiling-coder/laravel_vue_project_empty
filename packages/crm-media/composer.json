@@ -1,0 +1,54 @@
+{
+    "name": "letoceiling-coder/mediamanager",
+    "description": "Complete Laravel Vue Media Manager Package with folders, files, drag&drop sorting, image editor, and more",
+    "keywords": [
+        "laravel",
+        "vue",
+        "media",
+        "manager",
+        "files",
+        "images",
+        "upload",
+        "gallery",
+        "cropperjs"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "letoceiling-coder",
+            "email": "dsc-23@yandex.ru"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0",
+        "illuminate/database": "^10.0|^11.0",
+        "illuminate/http": "^10.0|^11.0",
+        "intervention/image": "^2.7|^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LetoceilingCoder\\MediaManager\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LetoceilingCoder\\MediaManager\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LetoceilingCoder\\MediaManager\\MediaManagerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
+
